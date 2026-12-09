@@ -12,7 +12,7 @@ provides=('openvector')
 makedepends=('cargo' 'git' 'python')
 options=(!lto !debug)
 source=("$pkgname::git+$url.git#tag=v$pkgver")
-sha256sums=('SKIP')
+sha256sums=('928441dc3cc7e31b0a658c46984e3c928d862214aa4e05b24425aee8124b4d1d')
 
 build() {
     cd "$pkgname/rust"
