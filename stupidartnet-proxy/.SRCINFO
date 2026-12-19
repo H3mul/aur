@@ -1,0 +1,18 @@
+pkgbase = stupidartnet-proxy
+	pkgdesc = Art-Net hold-last-look proxy (freeze) for nodes that blank when the source disconnects, built on stupidartnet
+	pkgver = 1.0.0
+	pkgrel = 1
+	url = https://github.com/H3mul/aur
+	install = stupidartnet-proxy.install
+	arch = any
+	license = MIT
+	depends = python
+	depends = python-stupidartnet
+	source = stupidartnet-proxy.py
+	source = stupidartnet-proxy.service
+	source = stupidartnet-proxy.env
+	sha256sums = 76fa3b97a528fe6d081788c35cbd8c48e081341ca352d2bcba15ac27bb1745c8
+	sha256sums = 0aae01d7e6cff34b7bd75f1399e8b049fe157b730887eef626529d29867adced
+	sha256sums = b6405a72d7b21c8c39ae270232dab46c05f68b8352e22e8384a598e73eafee80
+
+pkgname = stupidartnet-proxy
