@@ -2,8 +2,8 @@ name: Renovate
 
 on:
   schedule:
-    - cron: '0 0 * * *' # daily: opens PRs
-    - cron: '10 0 * * *' # second pass: automerges once CI has gone green
+    # One pass opens or rebases a PR, a later one automerges it once CI is green
+    - cron: '*/15 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
